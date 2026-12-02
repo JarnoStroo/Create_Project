@@ -8,10 +8,15 @@ app = Flask(__name__)
 def create():
     return "Hallo vanuit Azure"
 
-# # Health check: geeft JSON terug zodat machines kunnen zien of de app draait.
+# Health check: geeft JSON terug zodat machines kunnen zien of de app draait.
 @app.route("/health")
 def health():
     return {"status": "ok"}
+
+# About pagina.
+@app.route("/about")
+def about():
+    return {"naam": "Create_Project", "versie": "1.0"}
 
 # Start de webserver alleen als je dit bestand direct draait (python app.py).
 # host 0.0.0.0 = bereikbaar van buitenaf (nodig voor Docker en de VM), poort 5000.
