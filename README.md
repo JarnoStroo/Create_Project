@@ -39,6 +39,11 @@ flowchart LR
     end
     User["Browser"] -- HTTP :5000 --> NSG
 ```
+## Screenshots
+![Flask app running on Azure](docs/app-home.png)
+![/about endpoint](docs/app-about.png)
+![Green CI runs in GitHub Actions](docs/ci-runs.png)
+![Azure resource group](docs/azure-resources.png)
 
 ## Run locally
 
@@ -83,6 +88,8 @@ A failing test or a broken Dockerfile turns the build red before anything is dep
 - Auto-shutdown every night and a budget alert keep the Azure for Students credit under control.
 
 Deployment is currently done by hand (`git pull`, `docker build`, `docker run`); automating this is the next step on the roadmap.
+
+"The Azure resources were removed after the project to save costs; screenshots above show the running setup."
 
 ## What I learned
 
