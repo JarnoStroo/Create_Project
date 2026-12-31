@@ -43,7 +43,7 @@ flowchart LR
 ![Flask app running on Azure](docs/app-home.png)
 ![/about endpoint](docs/app-about.png)
 ![Green CI runs in GitHub Actions](docs/ci-runs.png)
-![Azure resource group](docs/azure-resources.png)
+![Azure resource group](docs/azure-recources.png)
 
 ## Run locally
 
